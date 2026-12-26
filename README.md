@@ -1,6 +1,6 @@
 # Hi, I'm Sharayu 👋
 
-🎓 Second Year CSE (AI & ML) Student  
+🎓 CSE (AI & ML) Student  
 💻 Interested in AI, Machine Learning, Backend Development & Open Source  
 🌱 Currently learning Python, ML, Data Structures and Open Source Contribution  
 🚀 Building projects focused on real-world student/community problems
